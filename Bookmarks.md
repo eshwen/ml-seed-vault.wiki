@@ -21,6 +21,10 @@
 ## References
 
 - https://www.kaggle.com/
+
+### Forecasting
+
+- https://www.kaggle.com/competitions/m5-forecasting-accuracy/overview
 - https://machinelearningmastery.com/category/time-series/
 
 # AI
