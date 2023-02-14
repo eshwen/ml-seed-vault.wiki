@@ -32,4 +32,5 @@
 
 - [ ] [Forecasting: Principles and Practice (3rd ed)](https://otexts.com/fpp3/)
   - Continue from section 7.2
+- Also see https://github.com/eshwen/ml-seed-vault/wiki/Forecasting-training-day-2022.11.22
 
