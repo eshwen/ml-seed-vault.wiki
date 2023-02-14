@@ -28,6 +28,10 @@
 - [ ] [TensorFlow Developer Certificate](https://www.tensorflow.org/certificate)
 	- Costs $100
 
+### Competitions
+
+- Check [Kaggle](https://kaggle.com)
+
 ## Forecasting
 
 - [ ] [Forecasting: Principles and Practice (3rd ed)](https://otexts.com/fpp3/)
