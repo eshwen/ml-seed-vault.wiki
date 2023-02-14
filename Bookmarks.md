@@ -1,12 +1,19 @@
 # Machine Learning
 
-## Model building
+## Frameworks/model building
 
 - https://huggingface.co/
 - https://www.tensorflow.org/
 - https://scikit-learn.org/stable/
+- https://pytorch.org/
 
 ## Packages
+
+### Frameworks/model building
+
+- https://github.com/tensorflow/tensorflow
+- https://github.com/scikit-learn/scikit-learn
+- https://github.com/pytorch/pytorch
 
 ### Logging
 
@@ -26,6 +33,10 @@
 
 - https://builtin.com/data-science/tour-top-10-algorithms-machine-learning-newbies
 - https://www.projectpro.io/article/common-machine-learning-algorithms-for-beginners/202#mcetoc_1g7709sni2r
+
+## Frameworks/model building
+
+- https://towardsdatascience.com/scikit-learn-tensorflow-pytorch-keras-but-where-to-begin-9b499e2547d0
 
 ### Forecasting
 
