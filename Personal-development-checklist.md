@@ -17,6 +17,8 @@
 
 - [ ] [Videos on Introducing ML](https://www.dataschool.io/15-hours-of-expert-machine-learning-videos/)
 	- Continue from chapter 3
+- [ ] [Kaggle's Intro to Deep Learning](https://www.kaggle.com/Learn/intro-to-Deep-Learning)
+- [ ] [Kaggle's Intermediate Machine Learning](https://www.kaggle.com/learn/intermediate-machine-learning)
 - [ ] [TensorFlow curriculum](https://www.tensorflow.org/resources/learn-ml?authuser=1)
 - [ ] [Microsoft’s Introduction to ML](https://github.com/microsoft/ML-For-Beginners/blob/main/1-Introduction/1-intro-to-ML/README.md)
 - [ ] [scikit-learn ML courses](https://www.dataschool.io/15-hours-of-expert-machine-learning-videos/)
