@@ -1,6 +1,6 @@
 # Machine Learning
 
-## Modelling
+## Model building
 
 - https://huggingface.co/
 - https://www.tensorflow.org/
