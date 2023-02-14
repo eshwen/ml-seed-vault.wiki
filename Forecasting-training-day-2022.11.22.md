@@ -11,7 +11,7 @@
 
 ## Forecasting: Principles and Practice
 
-[Forecasting: Principles and Practice (3rd ed)](https://otexts.com/fpp3/). Continue from section 7.2
+[Forecasting: Principles and Practice (3rd ed)](https://otexts.com/fpp3/). Got to section 7.2
 
 > The predictability of an event or a quantity depends on several factors including:
 > 
