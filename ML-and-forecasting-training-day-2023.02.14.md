@@ -1,0 +1,3 @@
+Start with general ML modelling by checking out Kaggle - a site focused on ML-based competitions with interesting problems and datasets.
+
+The [Titanic - Machine Learning from Disaster](https://www.kaggle.com/competitions/titanic) competition is the recommended starting point. Following an initial tutorial on how Kaggle operates (https://www.kaggle.com/code/alexisbcook/titanic-tutorial/notebook), the recommendation was to follow the [Intro to Machine Learning](https://www.kaggle.com/learn/intro-to-machine-learning) course.
