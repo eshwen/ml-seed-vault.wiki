@@ -4,6 +4,7 @@
 
 - https://huggingface.co/
 - https://www.tensorflow.org/
+- https://keras.io/
 - https://scikit-learn.org/stable/
 - https://pytorch.org/
 
@@ -12,6 +13,7 @@
 ### Frameworks/model building
 
 - https://github.com/tensorflow/tensorflow
+- https://github.com/keras-team/keras
 - https://github.com/scikit-learn/scikit-learn
 - https://github.com/pytorch/pytorch
 
