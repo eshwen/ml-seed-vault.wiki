@@ -1,6 +1,6 @@
 ## Aims
 
-- [x] Understand core elements of modelling project, focusing on time series once I have baseline (specific processes, etc.)
+- [x] Understand core elements of modelling project
   - [ ] Look at analyses from [Titanic - Machine Learning from Disaster | Kaggle](https://kaggle.com/c/titanic/overview)
   - [ ] Look at analyses from [Spaceship Titanic | Kaggle](https://www.kaggle.com/competitions/spaceship-titanic)
 - [ ] Understand principles behind logistic regression, tree-based models, tabular deep learning models
