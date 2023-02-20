@@ -1,6 +1,6 @@
 # [[Home]]
 
-# [Training days]
+# Training days
 
 ## [[Forecasting training day 2022.11.22]]
 
