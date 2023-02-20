@@ -1,4 +1,4 @@
-## [Training days] Terminology
+## Terminology
 
 - Forecast variable: the variable being forecast, i.e., the dependant variable
 - Predictor variable: the variable used for prediction in the forecast, i.e., the independent variable
