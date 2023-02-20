@@ -2,12 +2,12 @@
 
 # Training days
 
-## [[Forecasting training day 2022.11.22]]
+### [[Forecasting training day 2022.11.22]]
 
-## [[ML and forecasting training day 2023.02.14]]
+### [[ML and forecasting training day 2023.02.14]]
 
 # Miscellaneous
 
-## [[Bookmarks]]
+### [[Bookmarks]]
 
-## [[Personal development checklist]]
+### [[Personal development checklist]]
