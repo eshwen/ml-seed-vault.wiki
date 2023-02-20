@@ -27,3 +27,7 @@ Notebooks for practical tasks:
 
 - [ ] [Intro to Deep Learning | Kaggle](https://www.kaggle.com/learn/intro-to-deep-learning)
 - [ ] [Intermediate Machine Learning | Kaggle](https://www.kaggle.com/learn/intermediate-machine-learning)
+
+## Followup
+
+Followed [Intro to Deep Learning | Kaggle](https://www.kaggle.com/learn/intro-to-deep-learning). Through referential links, found a notebook on time series forecasting using CNNs (convolutional neural networks) and RNNs (recurrent neural networks): https://www.tensorflow.org/tutorials/structured_data/time_series.
