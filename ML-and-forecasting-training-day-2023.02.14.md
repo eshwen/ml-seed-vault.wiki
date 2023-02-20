@@ -31,3 +31,19 @@ Notebooks for practical tasks:
 ## Followup
 
 Followed [Intro to Deep Learning | Kaggle](https://www.kaggle.com/learn/intro-to-deep-learning). Through referential links, found a notebook on time series forecasting using CNNs (convolutional neural networks) and RNNs (recurrent neural networks): https://www.tensorflow.org/tutorials/structured_data/time_series.
+
+### Intro to Deep Learning notes
+
+Over and underfitting:
+
+> **Underfitting** the training set is when the loss is not as low as it could be because the model hasn't learned enough _signal_.
+> 
+> **Overfitting** the training set is when the loss is not as low as it could be because the model learned too much _noise_.
+> 
+> The trick to training deep learning models is finding the best balance between the two.
+
+Width and depth:
+
+> You can increase the capacity of a network either by making it _wider_ (more units to existing layers) or by making it _deeper_ (adding more layers).
+> 
+> Wider networks have an easier time learning more linear relationships, while deeper networks prefer more nonlinear ones. Which is better just depends on the dataset.
