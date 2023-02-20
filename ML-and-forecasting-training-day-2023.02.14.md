@@ -25,7 +25,7 @@ Notebooks for practical tasks:
 
 ## Next steps
 
-- [ ] [Intro to Deep Learning | Kaggle](https://www.kaggle.com/learn/intro-to-deep-learning)
+- [x] [Intro to Deep Learning | Kaggle](https://www.kaggle.com/learn/intro-to-deep-learning)
 - [ ] [Intermediate Machine Learning | Kaggle](https://www.kaggle.com/learn/intermediate-machine-learning)
 
 ## Followup
@@ -46,4 +46,7 @@ Width and depth:
 
 > You can increase the capacity of a network either by making it _wider_ (more units to existing layers) or by making it _deeper_ (adding more layers).
 > 
+
 > Wider networks have an easier time learning more linear relationships, while deeper networks prefer more nonlinear ones. Which is better just depends on the dataset.
+
+![Eshwen Bhal - Intro to Deep Learning](https://user-images.githubusercontent.com/24566108/220160804-004d1d87-c17b-454f-b59c-81f18f1a7701.png)
