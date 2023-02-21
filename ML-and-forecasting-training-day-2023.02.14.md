@@ -28,7 +28,7 @@ Notebooks for practical tasks:
 - [x] [Intro to Deep Learning | Kaggle](https://www.kaggle.com/learn/intro-to-deep-learning)
 - [ ] [Intermediate Machine Learning | Kaggle](https://www.kaggle.com/learn/intermediate-machine-learning)
 
-## Followup
+## Follow up
 
 Followed [Intro to Deep Learning | Kaggle](https://www.kaggle.com/learn/intro-to-deep-learning). Through referential links, found a notebook on time series forecasting using CNNs (convolutional neural networks) and RNNs (recurrent neural networks): https://www.tensorflow.org/tutorials/structured_data/time_series.
 
@@ -50,3 +50,12 @@ Width and depth:
 > Wider networks have an easier time learning more linear relationships, while deeper networks prefer more nonlinear ones. Which is better just depends on the dataset.
 
 ![Eshwen Bhal - Intro to Deep Learning](https://user-images.githubusercontent.com/24566108/220160804-004d1d87-c17b-454f-b59c-81f18f1a7701.png)
+
+Notebooks for practical tasks:
+
+- https://www.kaggle.com/code/eshwenbhal/exercise-a-single-neuron
+- https://www.kaggle.com/code/eshwenbhal/exercise-deep-neural-networks
+- https://www.kaggle.com/code/eshwenbhal/exercise-stochastic-gradient-descent
+- https://www.kaggle.com/code/eshwenbhal/exercise-overfitting-and-underfitting
+- https://www.kaggle.com/code/eshwenbhal/exercise-dropout-and-batch-normalization
+- https://www.kaggle.com/code/eshwenbhal/exercise-binary-classification
