@@ -44,5 +44,6 @@
 
 - https://www.kaggle.com/competitions/m5-forecasting-accuracy/overview
 - https://machinelearningmastery.com/category/time-series/
+- https://machinelearningmastery.com/exponential-smoothing-for-time-series-forecasting-in-python/
 
 # AI
