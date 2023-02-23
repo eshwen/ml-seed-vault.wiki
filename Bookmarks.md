@@ -35,6 +35,7 @@
 
 - https://builtin.com/data-science/tour-top-10-algorithms-machine-learning-newbies
 - https://www.projectpro.io/article/common-machine-learning-algorithms-for-beginners/202#mcetoc_1g7709sni2r
+- https://www.alteryx.com/glossary/supervised-vs-unsupervised-learning
 
 ## Frameworks/model building
 
