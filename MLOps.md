@@ -27,8 +27,8 @@ Some interesting tools are described below 🛠️.
 
 Here are some additional benefits of using MLflow:
 
-* **Increased collaboration:** MLflow makes it easy for data scientists and engineers to collaborate on machine learning projects. By tracking experiments and sharing code, teams can more easily reproduce results and iterate on models 🔁.
-* **Improved model quality:** MLflow can help you improve the quality of your machine learning models by providing a framework for tracking experiments and comparing different models.
-* **Reduced deployment time:** MLflow can help you reduce the time it takes to deploy machine learning models to production. By providing a standard format for packaging models, MLflow makes it easy to deploy models to a variety of environments 🌎.
+* 🔁 **Increased collaboration:** MLflow makes it easy for data scientists and engineers to collaborate on machine learning projects. By tracking experiments and sharing code, teams can more easily reproduce results and iterate on models.
+* 🧼 **Improved model quality:** MLflow can help you improve the quality of your machine learning models by providing a framework for tracking experiments and comparing different models.
+* 🌎 **Reduced deployment time:** MLflow can help you reduce the time it takes to deploy machine learning models to production. By providing a standard format for packaging models, MLflow makes it easy to deploy models to a variety of environments.
 
 Overall, MLflow is a powerful tool that can help you improve the machine learning lifecycle. If you are looking for a way to streamline your machine learning projects, MLflow is a great option 🚀.
